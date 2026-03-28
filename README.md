@@ -1,2 +1,2 @@
 # Quizz App
-Belajal NextJs dengan project sebuah aplikasi Quizz
+Belajar NextJs dengan project sebuah aplikasi Quizz
